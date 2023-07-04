@@ -3,7 +3,10 @@
 ## Step 1
 Client application / API development 
 * React vite + swc  
-* Strapi js + pm2 + MySQL
+> [Source](https://github.com/FlipAR-art/FlipAR)
+
+> [Documentation](https://github.com/FlipAR-art/FlipAR/wiki)
+* Strapi JS + pm2 + MySQL
 > [Source](https://github.com/FlipAR-art/Api)
 
 > [Documentation](https://github.com/FlipAR-art/Api/wiki)
