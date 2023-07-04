@@ -27,10 +27,13 @@ Client application / API development
 * XR/VR/AR 
 * TensorFlow
 > LLM settings
+
 > Detection settings
 * Animation preferences
 > loop
+
 > reactive and 3D speed optimization
+
 > Gltf preferences
 
 * WebGL render preferences
