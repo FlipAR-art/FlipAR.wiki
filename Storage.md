@@ -11,8 +11,8 @@ In their Profile page, users can choose to host their files differently:
 
 Setting up an IPFS server requires some technical knowledge, that's why we're offering access to easy-to-use services:
 
-* [Fleek.co](https://www.Fleek.co)
-* [Storj.io](https://www.storj.io)
+* [Fleek.co](https://www.Fleek.co) 3Gb Free for start
+* [Storj.io](https://www.storj.io) 250Gb Free for start
 
 ### Via an external service provider
 * Google Docs
