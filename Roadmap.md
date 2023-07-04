@@ -26,15 +26,15 @@ Client application / API development
 ## Scene Preferences
 * XR/VR/AR 
 * TensorFlow
-*   LLM settings
-*   Detection settings
+LLM settings
+Detection settings
 * Animation preferences
-*   loop
-*   reactive and 3D speed optimization
-*   Gltf preferences
+loop
+reactive and 3D speed optimization
+Gltf preferences
 
 * WebGL render preferences
- * Post-processing
+Post-processing
 
 ## Scene Editor
 ### Theatre JS animation framework
