@@ -1,6 +1,6 @@
 ## Background
 
-We're a collective of Developers and Creatives, passionate about Augmented Reality and Immersive Narration. 
+We're a collective of Developers and Creatives, passionate about Free Software, Augmented Reality and Immersive Narration. 
 
 5 years ago, we spent a year and a half exploring what was possible with React Native, arCore and arKit, to animate street art and create wonderful tales, sectioned from wall to wall, along a peregrination driven by navigation and maps. 
 
