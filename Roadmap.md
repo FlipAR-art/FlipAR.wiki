@@ -4,6 +4,9 @@
 Client application / API development 
 * React vite + swc  
 * Strapi js + pm2 + MySQL
+> [Source](https://github.com/FlipAR-art/Api)
+
+> [Documentation](https://github.com/FlipAR-art/Api/wiki)
  
 ### Authentication
 * Email
