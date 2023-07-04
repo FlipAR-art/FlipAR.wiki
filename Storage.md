@@ -5,14 +5,14 @@ By default, all users can save their files on the community's Strapi Server. How
 
 In their Profile page, users can choose to host their files differently:
 
-### Via IPFS 
+### Via [IPFS](https://ipfs.tech/) 
 * Lowest hosting costs on the market.
 * P2P is the best answer when file uploads are in high demand.
 
 Setting up an IPFS server requires some technical knowledge, that's why we're offering access to easy-to-use services:
 
-* Fleek.co
-* Storj.io
+* [Fleek.co](https://www.Fleek.co)
+* [Storj.io](https://www.storj.io)
 
 ### Via an external service provider
 * Google Docs
