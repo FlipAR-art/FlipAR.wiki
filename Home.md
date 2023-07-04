@@ -7,6 +7,7 @@ FlipAR is basically an open-source animation editor for augmented reality scenes
 * [Three.js](https://threejs.org/) , 
 * [R3F](https://github.com/pmndrs/react-three-fiber) (React Three Fiber) 
 * [DREI](https://github.com/pmndrs/drei)
+* [R3F/XR](https://github.com/pmndrs/react-xr)
 * [Theatre.js](https://www.theatrejs.com/). 
 
 It is also Open Format and use Creative Common contents.
