@@ -1,7 +1,4 @@
 Welcome to the FlipAR wiki!
-Welcome to the FlipAR wiki!
-
-[Spanish Wiki](/wiki/spanish/Home) 
 
 ## [Background](Background)
 ## About 
