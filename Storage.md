@@ -1,7 +1,7 @@
 ## Storage
 
 ### Strapi Storage
-By default, all users can save their files on the community's Strapi Server. However, they will be limited to 20 MB.
+By default, all users can save their files on the community's Strapi Server. However, they will be limited to 10 MB.
 
 In their Profile page, users can choose to host their files differently:
 
