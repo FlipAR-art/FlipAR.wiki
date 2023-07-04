@@ -22,3 +22,18 @@ Client application / API development
 * Storage
 * Hosting
 * Scenes
+
+## Scene Preferences
+* XR/VR/AR 
+* TensofFlow
+ * LLM settings
+ * Detection settings
+* Animation preferences
+ * loop
+* WEBGL render preferences
+ * Postprocessing
+
+## Scene Editor
+### Theatre js animation framework
+
+## Scene player
