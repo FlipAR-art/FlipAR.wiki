@@ -4,7 +4,7 @@
 
 * create a local account 
 * create an account with external service
->  * Facebook
+> Facebook
 
 > Instagram
 
