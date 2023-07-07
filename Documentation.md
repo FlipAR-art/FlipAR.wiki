@@ -76,3 +76,38 @@ On their Profile page, users can choose to host their pages differently:
 * Audio
 * Video
 * 3D Object (Obj, Gltf, Fbx, Glb)
+##### Online Catalog
+
+* [SketchFab](https://sketchfab.com/3d-models?features=downloadable&sort_by=-likeCount)
+
+##### Code file
+
+* 3D object optimization
+* Audio and sound spatialization
+* Animation
+* Scene player
+
+### Performance statistics
+### Mobile adaptive and 3D GPU efficiency
+### Textures
+##### Image Texture
+##### Video texture
+
+#### 3D elements
+* Cube
+* Sphere
+* Light
+* Group
+* Particles
+* Shaders
+* Mesh
+
+#### 3D files
+* Obj
+* Gltf
+* Fbx
+* Glb
+
+#### Video files
+#### Audio files
+#### Postprocessing
