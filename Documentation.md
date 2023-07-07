@@ -1,25 +1,11 @@
 # User documentation
 
 # Authentication
-
-
-
-# Register
-
-# Register
-
-# Login
-
-
-
-# Password recover
-
-## Password Recover
-
-## User Preferences Page
+## Register
+## Login
+## Password recover
 
 ## User preferences page
-
 ### User
 * name
 * avatar
@@ -47,79 +33,46 @@
 
 ### User Scene Lists
 #### Add new scene
-
-#### Edit Scene Preferences
-
-#### Edit Scene
-
-### Hosting
-
-### Storage
-
+#### Edit scene
+#### Scene preferences
+##### Storage
 By default, all users can store their files on the community Strapi Server. However, they will be limited to 10 MB.
 
 On their Profile page, users can choose to host their files differently:
 
-# FlipAR
+* FlipAR
+* GitHub
+* Storj
+* Fleek
+* NextCloud
 
-## FlipAR
-
-## GitHub
-
-## GitHub
-
-## Storj
-
-## Storj
-
-## Fleek
-
-## Fleek
-
-## NextCloud
-
-## NextCloud
-
-## Hosting
+##### Hosting
 
 By default, all users can host their pages on the community's Strapi Server. 
 
 On their Profile page, users can choose to host their pages differently:
 
-# FlipAR
-
-## FlipAR
-
-## GitHub
-
-## GitHub
-
-## Fleek
-
-## Fleek
-
-## Vercel
-
-## Vercel
-
-## Netlify
-
-## Netlify
-
-## Scene
-
-
-
-## Create new scene
-
-## Create new scene
-
-## Scene preferences
-
-## Scene preferences
+* FlipAR
+* GitHub
+* Fleek
+* Vercel
+* Netlify
 
 ### Camera detection preferences
 * Image detection
 * Plane detection
 * Object detection
-Object detection * Det
+* Face detection
+* Hand movement detection
+### Preferred camera type per device:
+* Desktop (multiple cameras)
+* Mobile + Tablet (front and rear camera)
+
+#### Edit scene
+#### Save scene
+#### Import
+##### File upload
+* Image
+* Audio
+* Video
+* 3D Object (Obj, Gltf, Fbx, Glb)
