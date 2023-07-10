@@ -11,7 +11,10 @@ Client application / API development
 
 > [Documentation](https://github.com/FlipAR-art/Api/wiki)
 
-## webcam 
+## webcams
+
+How to get the list of webcam connected
+
 ```
 // Check if the MediaDevices API is supported by the browser
 if (navigator.mediaDevices && navigator.mediaDevices.enumerateDevices) {
