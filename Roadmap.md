@@ -10,7 +10,36 @@ Client application / API development
 > [Source](https://github.com/FlipAR-art/Api)
 
 > [Documentation](https://github.com/FlipAR-art/Api/wiki)
- 
+
+## webcam 
+```
+// Check if the MediaDevices API is supported by the browser
+if (navigator.mediaDevices && navigator.mediaDevices.enumerateDevices) {
+  // Call the enumerateDevices method to retrieve device information
+  navigator.mediaDevices.enumerateDevices()
+    .then(function(devices) {
+      // Filter the devices to retrieve only videoinput devices (webcams)
+      var webcams = devices.filter(function(device) {
+        return device.kind === 'videoinput';
+      });
+
+      // Iterate over the webcams and display their information
+      webcams.forEach(function(webcam, index) {
+        console.log('Webcam ' + (index + 1) + ': ' + webcam.label);
+      });
+
+      // If no webcams are found
+      if (webcams.length === 0) {
+        console.log('No webcams found.');
+      }
+    })
+    .catch(function(err) {
+      console.error('Error retrieving devices:', err);
+    });
+} else {
+  console.error('The MediaDevices API is not supported by this browser.');
+}
+```
 ### Authentication
 * Email
 * Google
